@@ -1,4 +1,4 @@
-export default function MoviePage() {
+export function MovieDetailsPage() {
     return (
         <>
         
