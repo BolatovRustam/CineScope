@@ -1,6 +1,7 @@
+import { SearchBar } from "@/modules/search/components/SearchBar"
 import { Logo } from "@/shared/ui/Logot"
 import { NavLink } from "react-router"
-import {Search} from "lucide-react"
+
 
 
 const HEAD = [
@@ -45,15 +46,9 @@ export default function Header () {
                     {/* Поиск и Профиль */}
 
                     <div className="flex items-center gap-3">
-                        <input 
-                            type="text" 
-                            className="pl-3.5 pr-4 py-2 text-[#F5F5F5] border-[#232836] rounded-xl bg-[#151820] "
-                            placeholder="Фильмы, люди..."
-                        />        
+                        <SearchBar />
                         
-                        <div className="rounded-3xl bg-white px-5 py-5">
-                            <Search size={24}/>
-                        </div>
+                        <div className="flex items-center justify-center w-11 h-11 rounded-4xl border-2 border-[#232836] bg-linear-135 from-[#E5A00D] to-[#8A3A12]  font-bold cursor-pointer">Р</div>
                     </div>
                     
 
@@ -63,3 +58,4 @@ export default function Header () {
     )
 }
 
+// bg-[#E5A00D]
