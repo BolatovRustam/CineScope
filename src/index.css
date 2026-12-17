@@ -4,6 +4,19 @@
   background-color: #0D0F14;
 }
 
+@theme {
+  --color-bg-raised: #151820;
+  --color-bg-card: #1B1F29;
+  --color-border-default: #232836;
+
+  --color-text-primaty: #F5F5F5;
+  --color-text-secondary: #9298A5;
+  
+  --color-accent-default: #E5A00D;
+  --color-accent-hover: #F2B532;
+  --color-accent-tint: #E5A00D1F;
+}
+
 @utility container-page {
   max-width: 1360px;
   margin-inline: auto;

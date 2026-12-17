@@ -8,7 +8,7 @@ export function Logo () {
                 <img src={logo} alt="CineScope" className='h-8 w-8' />
                 <p className='text-[20px] font-semibold'>
                     <span className='text-white'>Cine</span>
-                    <span className='text-[#E5A00D]'>Scope</span>
+                    <span className='text-accent-default'>Scope</span>
                 </p>
             </Link>
 

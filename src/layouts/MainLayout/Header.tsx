@@ -1,5 +1,5 @@
 import { SearchBar } from "@/modules/search/components/SearchBar"
-import { Logo } from "@/shared/ui/Logot"
+import { Logo } from "@/shared/ui/Logo"
 import { NavLink } from "react-router"
 
 
