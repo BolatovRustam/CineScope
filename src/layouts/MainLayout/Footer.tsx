@@ -21,10 +21,13 @@ export default function Footer() {
                         <p className="pl-3.5 border-l border-text-secondary text-text-secondary">Исследуй мир кино</p>
                     </div>
 
-                    <nav className="text-text-secondary">
+                    <nav>
                             <ul className="flex gap-5">
                             { NAV.map(el => (
-                                <li key={el.to}>
+                                <li 
+                                    key={el.to}
+                                    className="text-text-secondary hover:text-white transition-colors"
+                                >
                                     <NavLink
                                         to={el.to}
                                     >
